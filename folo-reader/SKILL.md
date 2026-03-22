@@ -130,3 +130,4 @@ Wait for the user to confirm login before proceeding.
 - **AI features**: AI summaries and translation are Pro-only; mention this if relevant
 - **Unread counts**: Shown as badges next to feed groups (e.g., "99+", "21")
 - **Efficiency tip**: Use `browser_snapshot` rather than screenshots to read page content efficiently
+- **Always use the web app**: If Folo shows a prompt to download the desktop app, open the mobile app, or use a deep link (e.g., `folo://...`), ignore it and stay in the browser. Always navigate using `https://app.folo.is/...` URLs. Never suggest or follow desktop/mobile app links.
